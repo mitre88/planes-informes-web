@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Manrope, Sora } from "next/font/google";
+import { SITE_BASE_URL } from "@/lib/site-content";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -14,6 +15,7 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_BASE_URL),
   title: "PowerLink | Conectividad residencial y empresarial",
   description:
     "PowerLink - Tu proveedor de internet de confianza. Instalaciones residenciales y empresariales, cobertura amplia y soporte tecnico especializado.",

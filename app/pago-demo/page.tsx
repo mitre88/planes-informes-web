@@ -6,6 +6,9 @@ import { SITE_NAME, WHATSAPP_URL } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: `Pago | ${SITE_NAME}`,
   description: "Datos bancarios para realizar tu pago directo a PowerLink.",
+  alternates: {
+    canonical: "/pago-demo",
+  },
 };
 
 function ArrowLeftIcon() {

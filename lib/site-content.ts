@@ -1,5 +1,5 @@
 export const SITE_NAME = "PowerLink";
-export const SITE_BASE_URL = "https://planes-informes-web.vercel.app";
+export const SITE_BASE_URL = "https://www.internetpowerlink.com";
 export const SOCIAL_ROUTE = "/redes-demo";
 export const PAYMENT_ROUTE = "/pago-demo";
 export const WHATSAPP_URL =
