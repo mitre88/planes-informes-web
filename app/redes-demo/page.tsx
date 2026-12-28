@@ -6,6 +6,9 @@ import { SITE_NAME, SOCIAL_LINKS, WHATSAPP_URL } from "@/lib/site-content";
 export const metadata: Metadata = {
   title: `Redes Demo | ${SITE_NAME}`,
   description: "Acceso de demostracion para redes sociales y contacto de la marca.",
+  alternates: {
+    canonical: "/redes-demo",
+  },
 };
 
 function ArrowLeftIcon() {
